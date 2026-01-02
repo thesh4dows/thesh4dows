@@ -1,5 +1,5 @@
 # 💫 About Me:
-kraky<br><br>the pcb of kraky
+I'm working on the design of the PCB and the 3D rendering of it 
 
 
 ## 🌐 Socials:
