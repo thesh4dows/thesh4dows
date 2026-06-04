@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm working on the design of the PCB and the 3D rendering of the project kraky
+I'm working on the design of the PCB and the 3D rendering of the project kraky2
 
 
 ## 🌐 Socials:
